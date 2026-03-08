@@ -41,7 +41,7 @@ export default async function QuestionsPage({ params }: PageProps) {
         {/* Question list */}
         <div className="flex flex-col gap-3">
           {topicQuestions.map((q, idx) => (
-            <QuestionCard key={q.id} question={q} index={idx} />
+            <QuestionCard key={q.id} question={q} index={idx} topicKey={validTopic} />
           ))}
         </div>
 
